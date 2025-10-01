@@ -1,0 +1,85 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}   
+
+.hero{
+  background-size: cover;
+  color: white;
+  padding: 100px 0;
+}
+
+.card-img-top{
+  height: 200px;
+  width: 150px;
+  padding-top: 30px;
+  object-fit: cover;
+}
+
+#products .card{
+  border: 1px solid black;
+  margin-bottom: 30px;
+  margin-left: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  height: 400px;
+}
+
+.carousel-item active img{
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+  filter: blur(0px);
+}
+
+/* Navbar styles */
+.navbar{
+  background-color: #180909;
+  color: white;
+  padding: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-brand{
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-link{
+  color: white;
+  font-size: 1rem;
+  padding: 8px 15px;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-item .active{
+  color: #f8d7da;
+  font-weight: bold;
+  border-bottom: 2px solid #f8d7da;
+  position: relative;
+}
+
+.dropdown-menu{
+  background-color: #343a40;
+  border: none;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown-item{
+  color: white;
+  transition: 0.3s ease-in-out;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-item:hover {
+  background-color: #3a3a4e;
+} 
+
+.nav-item{
+  position: relative;
+}

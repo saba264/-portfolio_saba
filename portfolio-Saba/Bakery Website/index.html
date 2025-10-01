@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Nimcos Bakery</title>
+    <style>
+        #hero{
+       background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8mpwPr_CDuXsZtHAGvHWnqIP1jV_V-Cz7QQ&s);
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        /* Modal Styles */
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .modal-header {
+            border-bottom: none;
+        }
+
+        .modal-body {
+            padding: 20px;
+        }
+
+        .modal-title {
+            font-size: 24px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        .form-group textarea {
+            height: 150px;
+        }
+
+        .success-message {
+            color: green;
+            font-weight: bold;
+        }
+
+        .error-message {
+            color: red;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#menu">Menu</a>
+        </li>
+       </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero" class="hero text-white text-center py-5">
+    <div class="container">
+        <h2 class="display-4">Welcome To Nimcos</h2>
+        <p>Delicious food, unforgettable experience</p>
+        <a href="#menu" class="btn btn-primary">Menu Is Here!</a>
+    </div>
+   </section>
+
+<!-- Menu Section -->
+<section id="menu" class="container my-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <div class="row">
+        <div class="col-md-4 menu-item" data-toggle="modal" data-target="#menuItemModal" data-name="Dish 1" data-price="$10" data-description="Delicious dish with fresh ingredients." data-ingredients="Ingredients: Tomatoes, lettuce, cheese, and meat.">
+            <img src="download (1).jfif" alt="">
+            <h5>ITEM 1</h5>
+            <p>Price: 250</p>
+        </div>
+        <div class="col-md-4 menu-item" data-toggle="modal" data-target="#menuItemModal" data-name="Dish 2" data-price="$12" data-description="Savory dish with a twist of spices." data-ingredients="Ingredients: Rice, chicken, spices, and herbs.">
+            <img src="download (2).jfif" alt="">
+            <h5>ITEM 2</h5>
+            <p>Price: 320</p>
+        </div>
+        <div class="col-md-4 menu-item" data-toggle="modal" data-target="#menuItemModal" data-name="Dish 3" data-price="$15" data-description="A gourmet experience in every bite." data-ingredients="Ingredients: Fish, garlic, lemon, and herbs.">
+            <img src="images (4).jfif" alt="">
+            <h5>ITEM 3</h5>
+            <p>Price: 220</p>
+        </div>
+    </div>
+</section>
+
+<!-- About Us -->
+<section id="about" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">About Us</h2>
+        <p class="text-center">At Nimcos Bakery, we blend tradition with taste to create delicious, high-quality baked goods. From fresh bread to custom cakes, each item is crafted with care and passion. Whether you're celebrating a special occasion or just craving a treat, we're here to make every moment sweeter. Thank you for choosing Nimcos Bakery!</p>
+    </div> 
+</section>
+
+ <!-- Contact Section -->
+ <section id="contact" class="container my-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form id="contact-form">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Enter your message" rows="5" required></textarea>
+        </div>
+
+        <div class="form-group text-center">
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+
+        <div id="form-message" class="mt-3 text-center"></div>
+    </form>
+</section>
+
+<!-- Menu Item Modal -->
+<div class="modal fade" id="menuItemModal" tabindex="-1" role="dialog" aria-labelledby="menuItemModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="menuItemModalLabel">Dish Details</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <h5 id="menu-item-name"></h5>
+                <p><strong>Price:</strong> <span id="menu-item-price"></span></p>
+                <p><strong>Description:</strong> <span id="menu-item-description"></span></p>
+                <p><strong>Ingredients:</strong> <span id="menu-item-ingredients"></span></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Modal data population
+    $('#menuItemModal').on('show.bs.modal', function (event) {
+        var button = $(event.relatedTarget);
+        var name = button.data('name');
+        var price = button.data('price');
+        var description = button.data('description');
+        var ingredients = button.data('ingredients');
+
+        $('#menu-item-name').text(name);
+        $('#menu-item-price').text(price);
+        $('#menu-item-description').text(description);
+        $('#menu-item-ingredients').text(ingredients);
+    });
+
+    // Contact form submission handling
+    $('#contact-form').submit(function (e) {
+        e.preventDefault();
+        var formData = $(this).serialize();
+        $('#form-message').html('Thank you for contacting us! We will get back to you soon.').addClass('success-message');
+    });
+</script>
+
+
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2025 Restaurant Name. All Rights Reserved.</p>
+</footer>
+
+</section>
+</div>
+
+</body>
+</html>
